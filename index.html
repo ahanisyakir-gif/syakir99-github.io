@@ -1,1 +1,68 @@
-selamat datang di website
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Senja di Puncak</title>
+    <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #111827;
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+        }
+
+        .kartu-foto {
+            position: relative;
+            width: 380px;
+            max-width: 90%;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        }
+
+        .kartu-foto img {
+            width: 100%;
+            display: block;
+        }
+
+        /* Teks ditaruh di bagian langit atas agar foto tidak tertutup */
+        .teks {
+            position: absolute;
+            top: 25px;
+            left: 25px;
+            right: 25px;
+            color: white;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.7);
+        }
+
+        .teks h1 {
+            margin: 0 0 8px 0;
+            font-size: 26px;
+        }
+
+        .teks p {
+            margin: 0;
+            font-size: 14px;
+            line-height: 1.5;
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="kartu-foto">
+        <!-- Pastikan nama file fotomu sama dengan src di bawah ini -->
+        <img src="syakir.jpg" alt="Pemandangan Gunung">
+        
+        <div class="teks">
+            <h1>Di Atas Awan</h1>
+            <p>Menikmati tenang di antara langit dan danau. Rinjani, Segara Anak.</p>
+        </div>
+    </div>
+
+</body>
+</html>
